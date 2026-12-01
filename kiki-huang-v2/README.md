@@ -1,0 +1,16 @@
+# Kiki Huang — V2 reel series (@kikihuang.dxb)
+
+Hosting for Metricool scheduling. Separate from the Maison Velay files.
+
+| Post date (Dubai) | Film | Video | Cover |
+|---|---|---|---|
+| 2026-12-02 07:00 | 01 | [video](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/videos/2026-12-02_ep01_day-one-cash.mp4) | [cover](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/covers/2026-12-02_ep01_day-one-cash_cover.jpg) |
+| 2026-12-03 07:00 | 02 | [video](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/videos/2026-12-03_ep02_price-isnt-the-price.mp4) | [cover](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/covers/2026-12-03_ep02_price-isnt-the-price_cover.jpg) |
+| 2026-12-04 07:00 | 03 | [video](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/videos/2026-12-04_ep03_service-charge-trap.mp4) | [cover](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/covers/2026-12-04_ep03_service-charge-trap_cover.jpg) |
+| 2026-12-05 07:00 | 04 | [video](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/videos/2026-12-05_ep04_where-your-deposit-goes.mp4) | [cover](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/covers/2026-12-05_ep04_where-your-deposit-goes_cover.jpg) |
+| 2026-12-06 07:00 | 05 | [video](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/videos/2026-12-06_ep05_three-checks.mp4) | [cover](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/covers/2026-12-06_ep05_three-checks_cover.jpg) |
+| 2026-12-07 07:00 | 06 | [video](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/videos/2026-12-07_ep06_non-resident-deposit.mp4) | [cover](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/covers/2026-12-07_ep06_non-resident-deposit_cover.jpg) |
+| 2026-12-08 07:00 | 07 | [video](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/videos/2026-12-08_ep07_golden-visa-valuation.mp4) | [cover](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/covers/2026-12-08_ep07_golden-visa-valuation_cover.jpg) |
+| 2026-12-09 07:00 | 08 | [video](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/videos/2026-12-09_ep08_school-run-test.mp4) | [cover](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/covers/2026-12-09_ep08_school-run-test_cover.jpg) |
+| 2026-12-10 07:00 | 09 | [video](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/videos/2026-12-10_ep09_ready-or-off-plan.mp4) | [cover](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/covers/2026-12-10_ep09_ready-or-off-plan_cover.jpg) |
+| 2026-12-11 07:00 | 10 | [video](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/videos/2026-12-11_ep10_questions-before-keys.mp4) | [cover](https://raw.githubusercontent.com/Abdessoncoding/maisonvelay-reels/main/kiki-huang-v2/covers/2026-12-11_ep10_questions-before-keys_cover.jpg) |
